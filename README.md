@@ -68,6 +68,13 @@ arguments are never logged.
   exclusive jobs.
 - Unloading models is up to you. An idle model that Ollama keeps loaded still uses memory.
 
+## Similar tools
+
+[ramroom](https://github.com/mcpware/ramroom) queues coding-agent jobs by how much RAM each one
+is expected to need, so several can run side by side if they fit. Use it if you want memory-based
+admission. `modelturn` does not measure memory: you mark a job as exclusive or shared, and a
+waiting exclusive job goes first.
+
 ## Where it comes from
 
 The idea has been running in an earlier form on one 24 GB Mac that hosts several scheduled
