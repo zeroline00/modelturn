@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
-authors = [{ name = "modelturn contributors" }]
+authors = [{ name = "zeroline00" }]
 keywords = ["ollama", "apple-silicon", "local-llm", "lock", "memory", "mflux"]
 classifiers = [
   "Environment :: Console",
